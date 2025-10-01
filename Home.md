@@ -3,9 +3,10 @@ This is run book outlines information required and how to get them for Applicati
 
 We need 4 things:
 1. Primary domain: `eg. 26cfkx.onmicrosoft.com`
-2. Client Id: `eg. 11e9b4c5-eb08-462c-9d97-ac6a9fbd44c0`
-3. Client Secret `eg. hyw7Q~7o5yS3r3lIDPyWb7NyDvTFVoDvGhnID`
-4. API permissions
+2. Tenant ID (GUID): `eg. abf988bf-86f1-41af-91ab-2d7cd011db46`
+3. Client Id: `eg. 11e9b4c5-eb08-462c-9d97-ac6a9fbd44c0`
+4. Client Secret `eg. hyw7Q~7o5yS3r3lIDPyWb7NyDvTFVoDvGhnID`
+5. API permissions including CallRecords.Read.All and optionally OnlineMeetings.Read.All (for transcripts/recordings)
 
 ### Details
 #### 1. We begin by logging into Microsoft Azure Portal with Admin credentials (link: https://portal.azure.com/).
@@ -57,19 +58,21 @@ We need 4 things:
 #### 16. Search for "calendars" and select all entries in the list
 <img width="600" alt="Permissions for calendars" src="https://user-images.githubusercontent.com/40547999/155446634-1f39a447-ff4f-4555-92f0-101fa80f057c.png">
 
-#### 17. Now click on "Add permissions", this will add all the permissions but their status is still inactive.
+#### 17. Search for "callrecords". Expand CallRecords. Tick CallRecords.Read.All.
+
+#### 18. Now click on "Add permissions", this will add all the permissions but their status is still inactive.
 <img width="600" alt="Add permissions" src="https://user-images.githubusercontent.com/40547999/155446810-8938087a-4238-4886-a9a5-594834a95126.png">
 
-#### 18. Finally, click on "Grant admin consent for <org>" to grant all the permissions to the App
+#### 19. Finally, click on "Grant admin consent for <org>" to grant all the permissions to the App
 <img width="600" alt="Grant admin consent" src="https://user-images.githubusercontent.com/40547999/155446916-d496182b-7645-4714-94d3-a6f88e7f52cc.png">
 
-#### 19. Click Yes in the pop-up
+#### 20. Click Yes in the pop-up
 <img width="600" alt="Yes grant admin access" src="https://user-images.githubusercontent.com/40547999/155447300-ad543b1c-8ec5-4267-ac3a-e559ce971db8.png">
 
-#### 20. Look for green ticks. This the 4 out of 4 things to be done.
+#### 21. Look for green ticks. This the 4 out of 4 things to be done.
 <img width="600" alt="Look for green ticks" src="https://user-images.githubusercontent.com/40547999/155452457-f8b93fe0-93a2-47ce-b597-bfd23aa09b76.png">
 
-#### 21. Congrats! You are all done. Give yourself a pat on the back.
+#### 22. Congrats! You are all done. Give yourself a pat on the back.
 
 
 
